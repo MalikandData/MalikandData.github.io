@@ -3,7 +3,7 @@
   const DA = {
     skip: 'Spring til mit arbejde',
     role: 'Data Engineer',
-    who_line: 'Jeg er data engineer i København. Jeg er netop blevet færdig med en kandidat i Business Administration and Digital Business på Copenhagen Business School, og indtil december 2026 byggede jeg datapipelines hos GoCollective. Nu søger jeg et fuldtidsjob inden for data engineering.',
+    who_line: 'Jeg er data engineer i København. Jeg er netop blevet færdig med en kandidat i Business Administration and Digital Business på Copenhagen Business School, og jeg bygger datapipelines på deltid hos GoCollective. Nu søger jeg et fuldtidsjob inden for data engineering.',
     who_para: 'Jeg arbejder med AWS, Python, PySpark og SQL, og før det med Snowflake og Power BI hos DEAS. Mit speciale handler om, hvordan generativ AI bliver taget i brug i data engineering. Jeg er også medejer af Weft og Dovo.',
     cue: 'Projekter',
     n_aws: 'Vejrpipeline på AWS', n_layers: 'Pipeline til vejrdata',
@@ -34,7 +34,7 @@
     dovo_did: 'Jeg ejer Dovo sammen med Jawad Mehmood Khan Qayyum, som har skabt den. Den udgives til macOS og Windows.',
     h_career: 'Erfaring og uddannelse',
     j_go: 'Studentermedhjælper, Data Engineer', j_deas: 'Studentermedhjælper, Data og Indsigter', j_man: 'Studentermedhjælper, Data Analytics',
-    w_go: 'februar til december 2026', w_deas: 'november 2024 til marts 2026', w_man: 'februar til december 2022',
+    w_go: 'februar 2026 til nu', w_deas: 'november 2024 til marts 2026', w_man: 'februar til december 2022',
     e_msc: 'Kandidat i Business Administration and Digital Business', w_msc: '2025 til 2026, færdig december 2026',
     e_bsc: 'Bachelor i Business Administration and Digital Management', w_bsc: '2021 til 2024',
     e_hhx: 'HHX, handelsgymnasium', w_hhx: '2015 til 2018', e_hhxn: 'Snit 9,7',
