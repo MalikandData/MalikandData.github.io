@@ -270,6 +270,9 @@ nav a.on{color:var(--ink);font-weight:700;transform:translateX(6px)}
 .plot .grid line{stroke:var(--line);stroke-width:1}
 .plot .tick{stroke:var(--dim);stroke-width:1}
 .plot .series{fill:none;stroke:var(--bar);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.plot .col{fill:var(--bar)}
+.plot.bars text{font-size:17px}
+.plot.bars .val{fill:var(--ink);font-weight:600}
 .plot [hidden]{display:none} /* SVG shapes ignore the hidden attribute without this */
 .plot .hair{stroke:var(--dim);stroke-width:1}
 .plot .mark{fill:var(--bar);stroke:#fff;stroke-width:2}
